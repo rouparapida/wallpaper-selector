@@ -152,7 +152,3 @@ The project uses Python's standard library for terminal interaction, filesystem 
 - `awww` applies wallpapers and manages transition effects.
 - `pathlib` and `os` handle filesystem operations.
 - `subprocess` communicates with external applications.
-
-## License
-
-No license has been specified yet.
